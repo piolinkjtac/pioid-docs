@@ -1747,7 +1747,7 @@
 
 
 <h1 id="radius">RADIUS<a class="headerlink" href="#radius" title="Permanent link"></a></h1>
-<p>文書更新日:2026-08-26</p>
+<p>文書更新日:2026-12-17</p>
 <p><strong>PIO-ID 管理者ポータル＞認証＞RADIUS</strong>画面では、RADIUSに関する操作を行うことができます。</p>
 <h2 id="サポートする認証方式について">サポートする認証方式について<a class="headerlink" href="#サポートする認証方式について" title="Permanent link"></a></h2>
 <p>以下の認証方式をサポートしています。</p>
@@ -1756,15 +1756,11 @@
 <li>CHAP</li>
 <li>MSCHAPv2</li>
 <li>EAP-TLS</li>
-<li>EAP-TTLS-PAP</li>
 <li>PEAP(MSCHAPv2)</li>
 <li>MAC Authentication Bypass（認証スイッチ向け）</li>
 </ul>
-<p>ワンタイムパスワード認証を行う場合には、以下の認証方式のみサポートします。</p>
-<ul>
-<li>PAP</li>
-<li>EAP-TTLS-PAP</li>
-</ul>
+<p>ワンタイムパスワード認証でサポートする認証方式はPAPのみです。</p>
+<p>EAP-TTLS-PAPは<a href="../../pioid-notifications/notices/2026-12-17-eap-ttls-pap-discontinuation/">提供を終了</a>しました。</p>
 <h2 id="証明書失効crlの反映タイミング">証明書失効（CRL）の反映タイミング<a class="headerlink" href="#証明書失効crlの反映タイミング" title="Permanent link"></a></h2>
 <p>クラウドRADIUSが参照する証明書失効リスト（CRL）は<strong>毎時更新</strong>されるため、証明書の失効が認証へ反映されるまで最大で1時間かかります。</p>
 <h2 id="2種類のradiusサーバについて">2種類のRADIUSサーバについて<a class="headerlink" href="#2種類のradiusサーバについて" title="Permanent link"></a></h2>
