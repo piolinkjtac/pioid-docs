@@ -1392,11 +1392,7 @@
 
 
 <h1 id="elecom-無線lanアクセスポイントの設定例一覧">ELECOM 無線LANアクセスポイントの設定例一覧<a class="headerlink" href="#elecom-無線lanアクセスポイントの設定例一覧" title="Permanent link"></a></h1>
-<p>文書更新日:2026-11-19</p>
-<div class="admonition warning">
-<p class="admonition-title">Warning</p>
-<p>本設定ガイドはレビュー中のドラフトです。記載内容は変更する場合があります。</p>
-</div>
+<p>文書更新日:2026-12-18</p>
 <h2 id="検証環境">検証環境<a class="headerlink" href="#検証環境" title="Permanent link"></a></h2>
 <p>本設定ガイドは、以下の機器およびファームウェアで動作確認を行っています。
 機種やファームウェアのバージョンが異なる場合、画面表示や設定項目が一部変わることがあります。</p>
@@ -1404,6 +1400,7 @@
 <thead>
 <tr>
 <th style="text-align: left;"><strong>検証機種</strong></th>
+<th style="text-align: left;"><strong>無線LAN規格</strong></th>
 <th style="text-align: left;"><strong>ハードウェアバージョン</strong></th>
 <th style="text-align: left;"><strong>ファームウェアバージョン</strong></th>
 </tr>
@@ -1411,37 +1408,51 @@
 <tbody>
 <tr>
 <td style="text-align: left;"><a href="https://www.elecom.co.jp/products/WAB-BE187-M.html" target="_blank">WAB-BE187-M</a></td>
+<td style="text-align: left;">Wi-Fi 7</td>
 <td style="text-align: left;">1.0.0</td>
 <td style="text-align: left;">2.0.13</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="https://www.elecom.co.jp/products/WAB-BE36-M.html" target="_blank">WAB-BE36-M</a></td>
+<td style="text-align: left;">Wi-Fi 7</td>
 <td style="text-align: left;">1.0.0</td>
 <td style="text-align: left;">2.0.13</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="https://www.elecom.co.jp/products/WAB-BE36-S.html" target="_blank">WAB-BE36-S</a></td>
+<td style="text-align: left;">Wi-Fi 7</td>
 <td style="text-align: left;">1.0.0</td>
 <td style="text-align: left;">2.0.13</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="https://www.elecom.co.jp/products/WAB-BE72-M.html" target="_blank">WAB-BE72-M</a></td>
+<td style="text-align: left;">Wi-Fi 7</td>
 <td style="text-align: left;">1.0.0</td>
 <td style="text-align: left;">2.0.13</td>
 </tr>
+<tr>
+<td style="text-align: left;"><a href="https://www.elecom.co.jp/products/WAB-S1775.html" target="_blank">WAB-S1775</a></td>
+<td style="text-align: left;">Wi-Fi 6</td>
+<td style="text-align: left;">1.0.0</td>
+<td style="text-align: left;">2.2.0</td>
+</tr>
 </tbody>
 </table>
-<p>WAB-BE187-Mで標準RADIUSおよび拡張RADIUSを使用した詳細な動作確認を行っています。ほかの3機種では、同じRADIUSおよびSSID設定機能を使用して、パスワード認証とクライアント証明書認証に成功することを確認しています。</p>
+<p>WAB-BE187-MとWAB-S1775で標準RADIUSおよび拡張RADIUSを使用した詳細な動作確認を行っています。ほかのWi-Fi 7対応の3機種では、同じRADIUSおよびSSID設定機能を使用して、パスワード認証とクライアント証明書認証に成功することを確認しています。</p>
 <div class="admonition info">
 <p class="admonition-title">Info</p>
 <ul>
 <li>認証試験は5GHz帯で実施しています。</li>
 <li>各機器のローカルWeb管理画面で設定しています。</li>
+<li>各手順の画面例にはWAB-BE187-Mの設定画面を使用しています。</li>
 </ul>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>PIO-IDは、WPA3 Enterprise 192-bitをサポートしていません。<strong>WPAタイプ</strong>には<strong>WPA2/WPA3 Enterprise</strong>を設定してください。</p>
+<ul>
+<li>WAB-S1775を使用する場合は、ファームウェアを<a href="https://www.elecom.co.jp/support/download/network/wireless_lan/ap/wab-s1775/" target="_blank">2.2.0以降</a>に更新してください。</li>
+<li>PIO-IDは、WPA3 Enterprise 192-bitをサポートしていません。<strong>WPAタイプ</strong>には<strong>WPA2/WPA3 Enterprise</strong>を設定してください。</li>
+</ul>
 </div>
 <h2 id="パスワード認証">パスワード認証<a class="headerlink" href="#パスワード認証" title="Permanent link"></a></h2>
 <ul>
@@ -1458,6 +1469,7 @@
 <li><a href="https://www.elecom.co.jp/products/WAB-BE72-M.html" target="_blank">WAB-BE72-M 製品情報</a></li>
 <li><a href="https://www.elecom.co.jp/products/WAB-BE36-M.html" target="_blank">WAB-BE36-M 製品情報</a></li>
 <li><a href="https://www.elecom.co.jp/products/WAB-BE36-S.html" target="_blank">WAB-BE36-S 製品情報</a></li>
+<li><a href="https://www.elecom.co.jp/products/WAB-S1775.html" target="_blank">WAB-S1775 製品情報</a></li>
 </ul>
 <div class="footnote">
 <hr />

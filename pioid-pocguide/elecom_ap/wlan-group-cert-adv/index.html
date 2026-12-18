@@ -1481,10 +1481,10 @@
 
 
 <h1 id="無線lanアクセス-クライアント証明書認証">無線LANアクセス-クライアント証明書認証<a class="headerlink" href="#無線lanアクセス-クライアント証明書認証" title="Permanent link"></a></h1>
-<p>文書更新日:2026-10-21</p>
+<p>文書更新日:2026-12-18</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>本設定ガイドはレビュー中のドラフトです。記載内容は変更する場合があります。</p>
+<p>WAB-S1775を使用する場合は、ファームウェア2.2.0以降を使用してください。詳しくは<a href="../#検証環境">検証環境</a>をご覧ください。</p>
 </div>
 <h2 id="目的">目的<a class="headerlink" href="#目的" title="Permanent link"></a></h2>
 <ul>
@@ -1547,7 +1547,7 @@
 <ol>
 <li><strong>PIO-ID 管理者ポータル＞認証＞RADIUS＞簡易設定</strong>タブへ移動します。</li>
 <li><strong>カタログ表示</strong>ボタンをクリックします。</li>
-<li>カタログから<strong>ELECOM 無線LANアクセスポイント</strong>の<strong>登録</strong>ボタンをクリックします。<strong>ELECOM 無線LANアクセスポイント</strong>画面がポップアップします。</li>
+<li>カタログから<strong>RADIUS対応ネットワーク機器</strong>の<strong>登録</strong>ボタンをクリックします。<strong>RADIUS対応ネットワーク機器</strong>画面がポップアップします。</li>
 <li>
 <p><strong>基本情報</strong>タブに、以下を設定します。</p>
 <table>
@@ -1576,13 +1576,13 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>属性値</strong></td>
-<td style="text-align: left;"><code>ap.mtk.com</code>を入力します。</td>
+<td style="text-align: left;">WAB-BE187-M、WAB-BE36-M、WAB-BE36-S、WAB-BE72-Mの場合は、<code>ap.mtk.com</code>を入力します。<br>WAB-S1775の場合は、<code>RalinkAP</code>を入力します。</td>
 </tr>
 </tbody>
 </table>
 <div class="admonition info">
 <p class="admonition-title">Info</p>
-<p>ELECOM 無線LANアクセスポイントは、<code>ap.mtk.com</code>をNAS-Identifierとして送信します。この値は機器側で変更できません。</p>
+<p>WAB-S1775は、SSID1からSSID5に対応して <code>RalinkAP0</code> から <code>RalinkAP4</code> をNAS-Identifierとして送信します。NAS-Identifierは部分一致で検索されるため、<code>RalinkAP</code> でこれらのSSIDに一致します。NAS-Identifierは機器側で変更できません。</p>
 </div>
 </li>
 <li>
@@ -1684,7 +1684,7 @@
 <p class="admonition-title">Info</p>
 <ul>
 <li>PIO-IDは<code>Session-Timeout</code>属性を返さないため、機器に設定した<strong>セッションタイムアウト</strong>に従って再認証されます。</li>
-<li>RADIUSサーバの応答待ち時間は変更できません。ファームウェアバージョン2.0.13での検証では、応答がない場合に約20秒ごとにプライマリとセカンダリを切り替え、再送処理は約33秒間継続しました。これらは実測値であり、ファームウェアや通信環境により変わる場合があります。</li>
+<li>RADIUSサーバの応答待ち時間は変更できません。WAB-BE187-M（2.0.13）では、応答がない場合に約20秒ごとにプライマリとセカンダリを切り替え、再送処理は約33秒間継続しました。WAB-S1775（2.2.0）では、応答がない場合に1回の認証要求に対し約10秒でタイムアウトします。クライアントが認証要求を再送する場合は、接続処理全体にかかる時間が長くなります。これらは実測値であり、ファームウェアや通信環境により変わる場合があります。</li>
 </ul>
 </div>
 </li>
